@@ -1,0 +1,68 @@
+:root{
+  /* font size */
+  --font-xl:2rem;
+  --font-l:1.5rem;
+  --font-s:.8rem;
+
+  /* color */
+
+  /* 60% */
+  --first-clr:rgb(95, 158, 160);
+  /* 20% */
+  --second-clr:rgba(255, 255, 0, 0.8);
+  /* 10% */
+  --third-clr:rgba(255,255,255,0.7);
+  /* 10% */
+  --forth-clr:rgba(0, 0, 0, 0.8);
+
+
+
+
+  /* border-radius */
+
+  --bdr-radius-one:12px;
+  --bdr-radius-two:8px;
+  --bdr-radius-three:2px;
+
+
+}
+
+button{
+  
+  font-size: var(--font-s);
+  text-transform: uppercase;
+  background-color: var(--second-clr);
+  border: none;
+  padding: 2px 8px;
+  font-weight: 500;
+  border-radius: var(--bdr-radius-three);
+  border: 1px solid black;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.5);
+
+  cursor: pointer;
+
+  &:hover{
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.5) ;
+  }
+  &:active{
+    font-weight: 600;
+  }
+}
+    
+
+
+.img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 9 / 16;
+  display: block;
+}
+
+
+/* temprory css put on main css once fixed */
+
+
+
+

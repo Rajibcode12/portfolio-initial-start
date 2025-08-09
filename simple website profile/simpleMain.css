@@ -1,0 +1,550 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  scroll-behavior: smooth;
+  
+}
+
+h1,
+h2,
+h3,
+h4 {
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--fourth-clr);
+}
+
+
+body {
+  position: relative;
+
+  font-family: sans-serif;
+  width: 100dvw;
+  height: 100dvh;
+
+  overflow-x: hidden;
+  
+}
+
+.container-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 40px;
+  padding: 0 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+
+  background-color: var(--first-clr);
+
+  z-index: 100;
+}
+
+.nav-content {
+  position: relative;
+
+  width: 60%;
+  height: inherit;
+
+  list-style: none;
+}
+
+.big-screen {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+
+.nav-content>li>a {
+  position: relative;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: var(--font-s);
+  color: var(--forth-clr);
+
+
+
+  z-index: 1;
+}
+
+
+
+
+li a::after {
+  content: '';
+  position: absolute;
+  background-color: red;
+  width: 0%;
+  height: 10%;
+  z-index: -1;
+
+  bottom: 0;
+  left: 0;
+
+  transition: all .5s;
+}
+
+.nav-content li a:hover {
+  color: rgb(0, 0, 0);
+}
+
+
+.nav-content li a:hover::after {
+  width: 100%;
+}
+
+/* this is for small screen */
+
+.small-screen>li {
+  display: none;
+
+}
+
+.small-screen {
+  position: absolute;
+
+}
+
+.small-screen-btn {
+  display: none;
+}
+
+
+
+/* this is for toggle btn  */
+.toggle-btn {
+
+
+  position: relative;
+  width: 50px;
+  height: auto;
+  padding: 4px 0;
+
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+
+
+
+}
+
+.toggle-btn>span {
+  position: relative;
+  width: 1.8rem;
+  height: 4px;
+  border-radius: var(--bdr-radius-three);
+
+  background-color: rgb(0, 0, 0);
+}
+
+
+
+
+.hero-header {
+  position: relative;
+  width: 100%;
+  height: 80dvh;
+  overflow: hidden;
+
+  margin-top: 40px;
+
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto;
+  grid-template-areas: 'top top'
+    'left right'
+    'bottom bottom';
+
+
+}
+
+.hero-title {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  grid-area: top;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+
+  /* background-color: aqua; */
+}
+
+.hero-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+
+  gap: 1rem;
+  grid-area: left;
+
+  /* background-color: red; */
+
+}
+
+.hero-discription {
+  padding: 1rem;
+  text-align: right;
+}
+
+
+.hero-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  grid-area: right;
+
+  /* background-color: cadetblue; */
+}
+
+.bg-img-hero {
+
+  position: absolute;
+  top: 55%;
+  left: 35%;
+  transform: translate(-50%, -50%);
+
+  width: 50%;
+  max-width: 150px;
+  height: 60%;
+  max-height: 150px;
+  border: 2px solid black;
+  border-radius: 50% 60% 30% 40%;
+
+  background-image: url(foodpic.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.bg-img-hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+
+
+
+  width: 105%;
+  height: 105%;
+  border: 2px solid black;
+  border-radius: 50% 60% 30% 40%;
+
+  animation: rotate 5s infinite linear;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.hero-location {
+  position: relative;
+
+  height: 100%;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+
+  text-align: center;
+  grid-area: bottom;
+
+  /* background-color: burlywood; */
+}
+
+.hero-location>span {
+  background-color: white;
+  color: rgb(95, 158, 160);
+  transform: translateY(-4px);
+}
+
+
+
+
+/* start from gallery //////////////////////////////// */
+
+
+
+#gallery {
+
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.gallery-container {
+  width: max(80%, 100px);
+  margin-inline: auto;
+  height: auto;
+
+  position: relative;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+}
+
+
+.gallery-content {
+  position: relative;
+  width: 180px;
+  height: 180px;
+
+  /* make responsive height and width */
+  overflow: hidden;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+
+}
+
+.gallery-discription {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 100%);
+
+  background-color: rgba(0, 0, 0, 0.8);
+
+  padding: 2px 16px;
+  color: var(--second-clr);
+  opacity: 0;
+
+  transition: all .5s;
+}
+
+.gallery-content>img {
+  transition: all .5s;
+}
+
+.gallery-content:hover img {
+  scale: 1.4;
+}
+
+.gallery-content:hover .gallery-discription {
+  transform: translate(-50%, -10%);
+  opacity: 1;
+}
+
+
+/* below this is for about */
+
+
+#about {
+
+  position: relative;
+  width: 80%;
+  height: minmax(100px, 200px);
+  margin-inline: auto;
+
+
+}
+
+
+.about-container {
+  position: inherit;
+  display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: auto;
+
+  gap: 1rem;
+
+  width: 100%;
+  height: 100%;
+}
+
+
+
+.about-content {
+  position: inherit;
+  height: 200px;
+  width: minmax(100px, 200px);
+  
+
+  border: 2px solid black;
+}
+
+
+
+.img-content {
+  width: 100%;
+  height: 100%;
+  background-color: var(--forth-clr);
+  color: var(--third-clr);
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+
+  /* fix with responsive design at the moment it is overflowing towords right */
+  grid-template-columns: auto;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  padding: 0 1rem;
+  position: absolute;
+  gap: .5rem;
+  opacity: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: .5s ease;
+}
+
+.about-content:hover .img-content {
+  opacity: 1;
+
+}
+
+
+
+/* make a about for small device ==== with three rows   */
+
+#about1{
+  display: none;
+}
+
+
+
+
+
+
+#contact {
+  position: relative;
+  background-color: var(--first-clr);
+  width: 100dvw;
+  height: 50%;
+  margin-top: 1rem;
+  padding: 4px;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-inline: auto;
+  gap: 1.2rem;
+
+
+  width: max(50%, 200px);
+}
+
+
+
+
+.contact-social {
+  width: 100%;
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.contact-social>li a {
+  text-decoration: none;
+  color: var(--second-clr);
+  filter: drop-shadow(0px 2px 2px black);
+
+  transition: all .5s;
+}
+
+.contact-social li:hover .fa {
+  color: black
+}
+
+
+
+.contact-form {
+  /* background-color: blueviolet; */
+  width: 100%;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-form>a {
+  text-decoration: none;
+}
+
+.contact-form>a button {
+  font-size: var(--font-s);
+  text-transform: uppercase;
+  background-color: var(--second-clr);
+  border: none;
+  padding: 2px 8px;
+  font-weight: 500;
+  border-radius: var(--bdr-radius-three);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+
+
+}
+
+.contact-form-content>input:hover {
+  border: 2px solid black;
+  border-radius: var(--bdr-radius-three);
+}
+
+.bottom-cright {
+  width: 100%;
+  text-align: center;
+  margin: 1rem 0;
+
+}
+
+.icon-bottom {
+
+  color: rgb(0, 0, 0);
+  filter: drop-shadow(0px 2px 2px black);
+
+}

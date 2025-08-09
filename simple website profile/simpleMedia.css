@@ -1,0 +1,152 @@
+@media (max-width:500px) {
+
+
+
+
+  .big-screen {
+    display: none;
+  }
+
+  .small-screen {
+
+    position: absolute;
+    width: 80%;
+    height: calc(100% * 7);
+    right: 10%;
+    top: 110%;
+    border: 1px solid black;
+    border-radius: var(--bdr-radius-two);
+
+    text-align: center;
+    background-color: var(--first-clr);
+    /* backdrop-filter: blur(1px); */
+
+  }
+
+  .small-screen>li {
+    display: block;
+    padding: 1.5rem 0;
+  }
+
+
+  /* these are for JOIN btn for small screen and large screen */
+  .small-screen-btn {
+    display: block;
+  }
+
+  .big-screen-btn {
+    display: none;
+  }
+
+  /* this is for google icon toggle btn */
+  .toggle-btn {
+    display: flex;
+  }
+
+
+
+  .hero-img {
+    display: none;
+  }
+
+
+  .hero-header {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-discription {
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .hero-location {
+    display: none;
+  }
+
+
+
+  /* this is for about */
+
+  #about {
+
+    display: none;
+  
+
+  }
+
+  #about1 {
+    position: relative;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+
+    height: 180px;
+    width: 80%;
+    margin-inline: auto;
+
+    gap: 1rem;
+
+    /* overflow: hidden; */
+  }
+
+  .about1-content {
+    position: relative;
+    width: 100%;
+    height: 50px;
+
+    border: 2px solid black;
+  cursor: pointer;
+    overflow: hidden;
+
+
+  }
+
+  .about1-content-dis {
+    position: inherit;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+  }
+
+  .about1-content-dis>h1 {
+    padding: 0 0 0 .5rem;
+  }
+
+  .about1-content-dis>img {
+
+    width: 100px;
+    height: 48px;
+  }
+
+  .about1-content-hid {
+    position: absolute;
+    top: 110%;
+    height: 100%;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: .5rem;
+
+    opacity: 0;
+
+    transition: all .5s;
+  }
+
+  .about1-content:hover > .about1-content-hid{
+    top: 0;
+    opacity: 1;
+  }
+
+
+  #contact{
+  
+    justify-content:flex-start;
+    height: 50%;
+  }
+}
